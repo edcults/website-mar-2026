@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Member Login — Hydari Officers' Club</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══════════════════════════════════════════ -->
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">H</div>
+        <div class="nav-logo-text">
+          <strong>Hydari Officers' Club</strong>
+          <span>Ongole, Andhra Pradesh</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#facilities">Facilities</a></li>
+        <li><a href="index.html#events">Events</a></li>
+        <li><a href="committees.html">Committee</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="login.html" class="btn btn-gold active">Member Login</a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#facilities">Facilities</a>
+    <a href="index.html#events">Events</a>
+    <a href="committees.html">Committee</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ══ LOGIN FORM ═══════════════════════════════════════════ -->
+<div class="login-page">
+  <div class="login-card">
+    <div class="login-logo">
+      <div class="emblem">H</div>
+      <h2>Member Login</h2>
+      <p>Hydari Officers' Club, Ongole</p>
+    </div>
+
+    <form id="login-form">
+      <div class="form-group">
+        <label>Membership ID or Email</label>
+        <input type="text" placeholder="HOC-XXXX or email@example.com" required />
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required />
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+        <label style="display:flex;align-items:center;gap:8px;font-family:Arial,sans-serif;font-size:13px;cursor:pointer;">
+          <input type="checkbox" /> Remember me
+        </label>
+        <a href="#" style="font-family:Arial,sans-serif;font-size:13px;color:var(--navy);font-weight:600;">Forgot Password?</a>
+      </div>
+      <button type="submit" class="btn btn-navy">Sign In to Portal &rarr;</button>
+    </form>
+
+    <div class="divider">or</div>
+
+    <div style="text-align:center;">
+      <p style="font-family:Arial,sans-serif;font-size:13px;color:var(--gray-text);margin-bottom:12px;">
+        Demo access — click below to explore the member portal
+      </p>
+      <a href="portal.html" class="btn btn-gold" style="width:100%;justify-content:center;">Enter Demo Portal &rarr;</a>
+    </div>
+
+    <div class="login-footer">
+      <p>Not a member? <a href="index.html#contact">Contact the club office</a> to apply for membership.</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
